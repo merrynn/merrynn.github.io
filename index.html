@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meryn — Kişisel Portfolyo</title>
-<meta name="description" content="Meryn — kişisel portfolyo. Seçili işler, çalışma alanları ve iletişim.">
+<title>Meryn — Digital Portfolio</title>
+<meta name="description" content="Meryn — Personal digital portfolio. Curated work, focus areas, and professional presence.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -78,6 +78,9 @@ footer{border-top:1px solid var(--line);padding:44px 24px;text-align:center}
 footer .fname{font-size:.78rem;letter-spacing:.3em;font-weight:500}
 footer .fline{font-size:.78rem;color:var(--mut);margin-top:10px}
 footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
+footer .manager{font-size:.7rem;color:var(--mut);margin-top:16px;letter-spacing:.1em}
+footer .manager a{color:var(--acc);transition:.25s}
+footer .manager a:hover{color:#fff}
 .reveal{opacity:0;transform:translateY(26px);transition:.75s cubic-bezier(.16,1,.3,1)}
 .reveal.on{opacity:1;transform:none}
 @media(max-width:760px){
@@ -96,14 +99,14 @@ footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
 <nav>
   <div class="nav-in">
     <a href="#top" class="logo mono">MERYN</a>
-    <button class="burger" id="burger" aria-label="Menü">
+    <button class="burger" id="burger" aria-label="Menu">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
     <div class="nav-links" id="navLinks">
-      <a href="#about">Hakkında</a>
-      <a href="#focus">Alanlar</a>
-      <a href="#links">Bağlantılar</a>
-      <a href="#contact">İletişim</a>
+      <a href="#about">About</a>
+      <a href="#focus">Focus</a>
+      <a href="#links">Links</a>
+      <a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
@@ -111,50 +114,50 @@ footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
 <header class="hero" id="top">
   <div class="glow"></div>
   <div class="hero-in">
-    <p class="kicker mono">01 — KİŞİSEL PORTFOLYO</p>
+    <p class="kicker mono">01 — DIGITAL PRESENCE</p>
     <h1>MERYN</h1>
-    <p class="sub">Dijital Tasarım · İçerik Üretimi</p>
-    <p class="desc">Seçili işler, çalışma alanları ve iletişim kanalları tek sayfada — sade, hızlı ve derli toplu.</p>
+    <p class="sub">Digital Design · Content Curation</p>
+    <p class="desc">Selected works, focus areas, and professional channels consolidated in one place — minimal, fast, and structured.</p>
     <div class="cta">
-      <a class="btn" href="#focus">Alanları Gör</a>
-      <a class="btn ghost" href="#contact">İletişim</a>
+      <a class="btn" href="#focus">View Focus</a>
+      <a class="btn ghost" href="#contact">Contact</a>
     </div>
   </div>
-  <div class="scroll mono">KAYDIR<span></span></div>
+  <div class="scroll mono">SCROLL<span></span></div>
 </header>
 
 <section id="about">
   <div class="wrap two">
     <div class="reveal">
-      <span class="label mono">02 — HAKKINDA</span>
-      <h2>Kısa bir tanıtım</h2>
+      <span class="label mono">02 — ABOUT</span>
+      <h2>Brief Introduction</h2>
     </div>
     <div class="reveal">
-      <p><strong>Meryn.</strong> Buraya iki üç cümlelik gerçek bir tanıtım yaz: ne yapıyorsun, neyle ilgileniyorsun, neye odaklanıyorsun.</p>
-      <p>İkinci paragraf için de kısa bir şey: şu an üzerinde çalıştığın alan, öğrendiğin şey ya da birlikte çalışmak istediğin iş türü.</p>
+      <p><strong>Meryn.</strong> Focused on minimalist aesthetics, clean workflows, and intentional digital experiences. I believe in the power of structured curation and removing the unnecessary.</p>
+      <p>Currently exploring the intersection of visual identity and process optimization, building digital spaces that are both functional and visually refined.</p>
     </div>
   </div>
 </section>
 
 <section id="focus">
   <div class="wrap">
-    <span class="label mono reveal">03 — ALANLAR</span>
-    <h2 class="reveal">Üzerinde durduğum işler</h2>
+    <span class="label mono reveal">03 — FOCUS AREAS</span>
+    <h2 class="reveal">What I work on</h2>
     <div class="grid">
       <div class="card reveal">
         <span class="num">01</span>
-        <h3>Tasarım</h3>
-        <p>Görsel düzen, tipografi ve marka tutarlılığı üzerine çalışmalar. Buraya kendi kapsamını yaz.</p>
+        <h3>Visual Design</h3>
+        <p>Typography, visual hierarchy, and brand consistency. Crafting interfaces that prioritize clarity and elegance.</p>
       </div>
       <div class="card reveal">
         <span class="num">02</span>
-        <h3>İçerik</h3>
-        <p>Metin, sosyal medya ve sunum içerikleri. Buraya kendi kapsamını yaz.</p>
+        <h3>Curation</h3>
+        <p>Digital resource management, workflow optimization, and structured archiving of valuable tools and references.</p>
       </div>
       <div class="card reveal">
         <span class="num">03</span>
-        <h3>Organizasyon</h3>
-        <p>Etkinlik, takvim ve süreç takibi. Buraya kendi kapsamını yaz.</p>
+        <h3>Organization</h3>
+        <p>Process tracking, systematic planning, and maintaining a disciplined approach to digital project management.</p>
       </div>
     </div>
   </div>
@@ -162,8 +165,8 @@ footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
 
 <section id="links">
   <div class="wrap">
-    <span class="label mono reveal">04 — BAĞLANTILAR</span>
-    <h2 class="reveal">Beni bulabileceğin yerler</h2>
+    <span class="label mono reveal">04 — LINKS</span>
+    <h2 class="reveal">Where to find me</h2>
     <div class="list">
       <a class="row reveal" href="https://github.com/merrynn" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.8 5a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.4 0C7.2 1.1 6.1 1.4 6.1 1.4A4.9 4.9 0 0 0 6 5a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7A3.4 3.4 0 0 0 10 17.9V22"/></svg>
@@ -177,16 +180,10 @@ footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
         <span class="val">guns.lol/meryn</span>
         <span class="go">→</span>
       </a>
-      <a class="row reveal" href="https://instagram.com/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        <span class="who">Instagram</span>
-        <span class="val">@kullaniciadi</span>
-        <span class="go">→</span>
-      </a>
-      <a class="row reveal" href="https://open.spotify.com/" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 15c2.5-1 5.5-1 8 .5"/><path d="M7.5 11.5c3-1.2 6.5-1 9 .8"/><path d="M7 8c3.5-1.3 7.5-1 10.5 1"/></svg>
-        <span class="who">Spotify</span>
-        <span class="val">Dinleme listeleri</span>
+      <a class="row reveal" href="https://merrynn.github.io" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span class="who">Portfolio</span>
+        <span class="val">merrynn.github.io</span>
         <span class="go">→</span>
       </a>
     </div>
@@ -195,19 +192,22 @@ footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
 
 <section id="contact">
   <div class="wrap">
-    <span class="label mono reveal">05 — İLETİŞİM</span>
-    <h2 class="reveal">Birlikte çalışalım</h2>
+    <span class="label mono reveal">05 — CONTACT</span>
+    <h2 class="reveal">Get in Touch</h2>
     <div class="contact-box reveal">
-      <p>İş teklifi, iş birliği ya da sadece merhaba. E-posta en hızlı yol, genelde aynı gün dönüş yapıyorum.</p>
-      <a class="mail" href="mailto:ornek@mail.com">ornek@mail.com</a>
+      <p>Direct inquiries and casual messages are currently closed. This digital presence is curated primarily for archival, networking, and portfolio purposes.</p>
+      <span class="mail" style="color:var(--mut); border-color:var(--line); cursor: default;">Contact Unavailable</span>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="fname mono">MERYN</div>
-  <div class="fline">guns.lol/meryn</div>
-  <div class="fbot">© <span id="yil">2026</span> — Tüm hakları saklıdır.</div>
+  <div class="fline">Digital Presence & Curation</div>
+  <div class="fbot">© <span id="yil">2026</span> — All rights reserved.</div>
+  <div class="manager mono">
+    DIGITAL PRESENCE MANAGED AND MAINTAINED BY <a href="https://mucahidbalci.github.io" target="_blank">MUCAHIDBALCI</a>
+  </div>
 </footer>
 
 <script>
