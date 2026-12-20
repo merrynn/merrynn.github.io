@@ -1,10 +1,103 @@
-
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meryn — Kişisel Portfolyo</title>
+<meta name="description" content="Meryn — kişisel portfolyo. Seçili işler, çalışma alanları ve iletişim.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080a; --panel:#0c0e11; --line:rgba(255,255,255,.08);
+  --txt:#f2f3f5; --mut:#8c929b; --acc:#d8b98a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,sans-serif;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{
+  content:"";position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.35;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+::selection{background:var(--acc);color:#07080a}
+a{color:inherit;text-decoration:none}
+.mono{font-family:"JetBrains Mono",monospace}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,8,10,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1080px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:.8rem;letter-spacing:.3em;font-weight:500}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:.82rem;color:var(--mut);position:relative;transition:.25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:0;background:var(--acc);transition:.3s}
+.nav-links a:hover{color:var(--txt)}
+.nav-links a:hover::after{width:100%}
+.burger{display:none;background:none;border:0;color:var(--txt);cursor:pointer;padding:6px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;padding:120px 24px 90px;overflow:hidden}
+.glow{position:absolute;inset:0;background:radial-gradient(680px 420px at 22% 30%,rgba(216,185,138,.10),transparent 70%);pointer-events:none}
+.hero-in{max-width:1080px;margin:0 auto;width:100%;position:relative}
+.kicker{font-size:.7rem;letter-spacing:.28em;color:var(--acc);margin-bottom:26px}
+h1{font-size:clamp(2.8rem,10vw,6.4rem);font-weight:800;letter-spacing:-.045em;line-height:.92}
+.sub{margin-top:22px;font-size:clamp(.95rem,2.4vw,1.2rem);font-weight:500;color:var(--txt);opacity:.9}
+.desc{margin-top:14px;max-width:520px;color:var(--mut);font-size:.98rem}
+.cta{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border:1px solid var(--acc);background:var(--acc);color:#07080a;border-radius:4px;font-size:.84rem;font-weight:600;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(216,185,138,.18)}
+.btn.ghost{background:transparent;color:var(--txt);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc);box-shadow:none}
+.scroll{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);font-size:.62rem;letter-spacing:.3em;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll span{width:1px;height:46px;background:linear-gradient(var(--acc),transparent)}
+section{padding:100px 24px;border-top:1px solid var(--line)}
+.wrap{max-width:1080px;margin:0 auto}
+.label{font-size:.68rem;letter-spacing:.28em;color:var(--acc);margin-bottom:14px;display:block}
+h2{font-size:clamp(1.7rem,4.6vw,2.7rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-bottom:26px}
+.two{display:grid;grid-template-columns:1fr;gap:34px}
+@media(min-width:800px){.two{grid-template-columns:1fr 1.3fr;gap:60px}}
+.two p{color:var(--mut);margin-bottom:16px;font-size:.97rem}
+.two p strong{color:var(--txt);font-weight:600}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:38px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:26px;transition:.35s;position:relative}
+.card:hover{border-color:rgba(216,185,138,.4);transform:translateY(-4px);background:#101317}
+.num{font-family:"JetBrains Mono",monospace;font-size:.66rem;color:var(--acc);opacity:.55;letter-spacing:.2em}
+.card h3{font-size:1.02rem;font-weight:600;margin:14px 0 10px;letter-spacing:-.01em}
+.card p{font-size:.88rem;color:var(--mut)}
+.list{margin-top:34px;border-top:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:16px;padding:20px 4px;border-bottom:1px solid var(--line);transition:.28s}
+.row:hover{padding-left:16px;border-bottom-color:rgba(216,185,138,.45)}
+.row svg{width:17px;height:17px;stroke:var(--mut);fill:none;stroke-width:1.6;flex-shrink:0;transition:.28s}
+.row:hover svg{stroke:var(--acc)}
+.row .who{font-size:.7rem;letter-spacing:.2em;color:var(--mut);text-transform:uppercase;min-width:110px}
+.row .val{font-size:.92rem;font-weight:500}
+.row .go{margin-left:auto;color:var(--mut);font-size:.8rem;transition:.28s}
+.row:hover .go{color:var(--acc);transform:translateX(3px)}
+.contact-box{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:38px;margin-top:34px}
+.contact-box p{color:var(--mut);font-size:.94rem;max-width:460px;margin-bottom:24px}
+.mail{font-family:"JetBrains Mono",monospace;font-size:clamp(.85rem,2.6vw,1.1rem);border-bottom:1px solid var(--acc);padding-bottom:3px;transition:.25s}
+.mail:hover{color:var(--acc)}
+footer{border-top:1px solid var(--line);padding:44px 24px;text-align:center}
+footer .fname{font-size:.78rem;letter-spacing:.3em;font-weight:500}
+footer .fline{font-size:.78rem;color:var(--mut);margin-top:10px}
+footer .fbot{font-size:.72rem;color:#5c626a;margin-top:22px}
+.reveal{opacity:0;transform:translateY(26px);transition:.75s cubic-bezier(.16,1,.3,1)}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:760px){
+  .burger{display:block}
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:rgba(7,8,10,.98);border-bottom:1px solid var(--line);display:none;padding:8px 24px 20px}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;font-size:.9rem;width:100%}
+  section{padding:72px 20px}
+  .contact-box{padding:26px}
+  .row .who{min-width:88px;font-size:.64rem}
+}
+</style>
+</head>
+<body>
 
 <nav>
   <div class="nav-in">
     <a href="#top" class="logo mono">MERYN</a>
     <button class="burger" id="burger" aria-label="Menü">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
     <div class="nav-links" id="navLinks">
       <a href="#about">Hakkında</a>
@@ -43,7 +136,7 @@
   </div>
 </section>
 
-<section>
+<section id="focus">
   <div class="wrap">
     <span class="label mono reveal">03 — ALANLAR</span>
     <h2 class="reveal">Üzerinde durduğum işler</h2>
@@ -67,31 +160,31 @@
   </div>
 </section>
 
-<section>
+<section id="links">
   <div class="wrap">
     <span class="label mono reveal">04 — BAĞLANTILAR</span>
     <h2 class="reveal">Beni bulabileceğin yerler</h2>
     <div class="list">
-      <a class="row reveal" href="https://github.com/merrynn" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.8 5a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.4 0C7.2 1.1 6.1 1.4 6.1 1.4A4.9 4.9 0 0 0 6 5a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7A3.4 3.4 0 0 0 10 17.9V22"></path></svg>
+      <a class="row reveal" href="https://github.com/merrynn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.8 5a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.4 0C7.2 1.1 6.1 1.4 6.1 1.4A4.9 4.9 0 0 0 6 5a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7A3.4 3.4 0 0 0 10 17.9V22"/></svg>
         <span class="who">GitHub</span>
         <span class="val">github.com/merrynn</span>
         <span class="go">→</span>
       </a>
-      <a class="row reveal" href="https://guns.lol/meryn" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"></path><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"></path></svg>
+      <a class="row reveal" href="https://guns.lol/meryn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>
         <span class="who">Guns.lol</span>
         <span class="val">guns.lol/meryn</span>
         <span class="go">→</span>
       </a>
-      <a class="row reveal" href="https://instagram.com/" rel="noopener">
-        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      <a class="row reveal" href="https://instagram.com/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
         <span class="who">Instagram</span>
         <span class="val">@kullaniciadi</span>
         <span class="go">→</span>
       </a>
-      <a class="row reveal" href="https://open.spotify.com/" rel="noopener">
-        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M8 15c2.5-1 5.5-1 8 .5"></path><path d="M7.5 11.5c3-1.2 6.5-1 9 .8"></path><path d="M7 8c3.5-1.3 7.5-1 10.5 1"></path></svg>
+      <a class="row reveal" href="https://open.spotify.com/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 15c2.5-1 5.5-1 8 .5"/><path d="M7.5 11.5c3-1.2 6.5-1 9 .8"/><path d="M7 8c3.5-1.3 7.5-1 10.5 1"/></svg>
         <span class="who">Spotify</span>
         <span class="val">Dinleme listeleri</span>
         <span class="go">→</span>
@@ -117,5 +210,13 @@
   <div class="fbot">© <span id="yil">2026</span> — Tüm hakları saklıdır.</div>
 </footer>
 
-
-
+<script>
+document.getElementById('yil').textContent = new Date().getFullYear();
+const burger = document.getElementById('burger'), navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
